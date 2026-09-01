@@ -184,8 +184,4 @@ uvicorn main:app --reload
 | RAG Framework | [LangChain](https://langchain.com) |
 | PDF Parsing | [PyPDF](https://pypdf.readthedocs.io) |
 
----
 
-## 📄 License
-
-MIT — use it, modify it, build on it.
